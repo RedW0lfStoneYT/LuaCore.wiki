@@ -1,4 +1,4 @@
-## Using the built in [RandomCollection](https://docs.selenadevelopment.com/LuaCore/dev/selena/luacore/utils/RandomCollection.html) 
+## Using the built in [RandomCollection<E>](https://docs.selenadevelopment.com/LuaCore/dev/selena/luacore/utils/RandomCollection.html) 
 You can use this class for many things, for example you can use it for a rewards list for crates or block drops
 ### Example usage
 With random seed
