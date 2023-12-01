@@ -2,6 +2,7 @@
 To add the API to your plugin you must first add it into your 
 Gradle or Maven project
 
+![Latest version](https://repo.selenadevelopment.com/api/badge/latest/releases/dev/selena/lua/LuaCore?name=Latest+Version)
 ## Maven
 ```xml
 <repository>
@@ -14,7 +15,7 @@ Gradle or Maven project
 <dependency>
   <groupId>dev.selena.lua</groupId>
   <artifactId>LuaCore</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>VERSION</version>
 </dependency>
 ```
 
@@ -33,7 +34,7 @@ repositories {
 ```gradle
 dependencies {
 // ...
-   implementation "dev.selena.lua:LuaCore:1.0-SNAPSHOT"
+   implementation "dev.selena.lua:LuaCore:VERSION"
 // ...
 }
 ```
@@ -51,7 +52,7 @@ repositories {
 ```gradle
 dependencies {
 // ...
-   implementation("dev.selena.lua:LuaCore:1.0-SNAPSHOT")
+   implementation("dev.selena.lua:LuaCore:VERSION")
 // ...
 }
 ```
