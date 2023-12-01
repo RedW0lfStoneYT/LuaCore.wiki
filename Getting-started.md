@@ -13,8 +13,8 @@ example usage `LuaManager.loadResourceFolder("foo");`
 
 
 ## Calling lua scripts
-You can call lua scripts in many ways refer to the [LuaManager docs](https://docs.selenadevelopment.com/luacore/dev/selena/luacore/utils/lua/LuaManager.html) 
-Example event call using [runEvent(script, player, event)](https://docs.selenadevelopment.com/luacore/dev/selena/luacore/utils/lua/LuaManager.html#runEvent(java.lang.String,org.bukkit.entity.Player,org.bukkit.event.Event))
+You can call lua scripts in many ways refer to the [LuaManager docs](https://docs.selenadevelopment.com/dev/selena/luacore/utils/lua/LuaManager.html) 
+Example event call using [runEvent(script, player, event)](https://docs.selenadevelopment.com/dev/selena/luacore/utils/lua/LuaManager.html#runEvent(java.lang.String,org.bukkit.entity.Player,org.bukkit.event.Event))
 ```java
     @EventHandler
     public void blockPlace(BlockPlaceEvent event) {
