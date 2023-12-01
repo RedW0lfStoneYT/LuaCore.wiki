@@ -1,6 +1,6 @@
 ## The config loader
 The config loader was originally uploaded to [Spigot by uksspy](https://www.spigotmc.org/threads/easy-json-config-files-with-gson.222237/) and has been edited by me for a better experience.
-You can use the [ConfigLoader](https://docs.selenadevelopment.com/luacore/dev/selena/luacore/utils/config/ConfigLoader.html) to create a JSON config file from a Java class, and populate the class variables from the JSON to load any changes.
+You can use the [ConfigLoader](https://docs.selenadevelopment.com/dev/selena/luacore/utils/config/ConfigLoader.html) to create a JSON config file from a Java class, and populate the class variables from the JSON to load any changes.
 
 ### First you should create an enum to store the mapped classes in memory
 Though it is not required and There is defiantly other ways to do this, I have found this to be the best method for myself
