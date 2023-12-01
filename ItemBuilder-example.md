@@ -1,5 +1,5 @@
 ## The Item builder class
-The [ItemBuilder class](https://docs.selenadevelopment.com/luacore/dev/selena/luacore/utils/items/ItemBuilder.html) is used to make creating custom items more streamline.
+The [ItemBuilder class](https://docs.selenadevelopment.com/dev/selena/luacore/utils/items/ItemBuilder.html) is used to make creating custom items more streamline.
 
 Example usage
 ```java
