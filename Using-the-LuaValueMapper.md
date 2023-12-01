@@ -1,4 +1,4 @@
-## Using the [LuaValueMapper](https://docs.selenadevelopment.com/luacore/dev/selena/luacore/utils/lua/LuaValueMapper.html) 
+## Using the [LuaValueMapper](https://docs.selenadevelopment.com/dev/selena/luacore/utils/lua/LuaValueMapper.html) 
 The LuaValueMapper can be used for mapping Lua values from a Lua script to a Java class.
 (Be sure that the Java variables have the same name as the LUA variables)
 
