@@ -1,9 +1,11 @@
 # Adding the API to your plugin
 To add the API to your plugin you must first add it into your 
-Gradle or Maven project
+Gradle or Maven project  
+Be sure to shadow/shade the lib into your plugin.
 
 ![Latest version](https://repo.selenadevelopment.com/api/badge/latest/releases/dev/selena/lua/LuaCore?name=Latest+Version)
 ## Maven
+For maven you will need to view the [shade plugin](https://maven.apache.org/plugins/maven-shade-plugin/) details.
 ```xml
 <repository>
   <id>selena-repos-releases</id>
@@ -38,6 +40,35 @@ dependencies {
 // ...
 }
 ```
+```gradle
+plugins {
+    // ...
+    id 'com.github.johnrengelman.shadow' version '7.1.2'
+    // ...
+}
+// ...
+apply plugin: 'java'
+// ...
+// Note, This is just the method that works for me
+shadowJar {
+
+    dependsOn(jar)
+    archiveName = rootProject.name
+    dependencies {
+        include(dependency('dev.selena.lua:LuaCore'))
+    }
+    relocate 'dev.selena', 'NEW.LOCATION'
+
+    zip64 true
+    subprojects.each { subproject ->
+        from subproject.sourceSets.main.output.classesDirs
+        from subproject.sourceSets.main.output.resourcesDir
+    }
+
+    configurations = [project.configurations.getByName("runtimeClasspath")]
+}
+```
+
 ## Gradle kotlin
 ```gradle
 repositories {
@@ -56,4 +87,32 @@ dependencies {
 // ...
 }
 ```
-Be sure to shadow/shade the API into your plugin
+```gradle
+// Note, This section is untested. I have not used kotlin for this 
+plugins {
+    // ...
+    id("com.github.johnrengelman.shadow") version "7.1.2"
+    // ...
+}
+// ...
+apply(plugin = "java")
+// ...
+// Note, This is just the method that works for me
+shadowJar {
+
+    dependsOn(jar)
+    archiveName = rootProject.name
+    dependencies {
+        include(dependency("dev.selena.lua:LuaCore"))
+    }
+    relocate "dev.selena", "NEW.LOCATION"
+
+    zip64 true
+    subprojects.each { subproject ->
+        from subproject.sourceSets.main.output.classesDirs
+        from subproject.sourceSets.main.output.resourcesDir
+    }
+
+    configurations = listOf(project.configurations.getByName("runtimeClasspath"))
+}
+```
