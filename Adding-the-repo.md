@@ -53,7 +53,7 @@ apply plugin: 'java'
 shadowJar {
 
     dependsOn(jar)
-    archiveName = rootProject.name
+    archiveName = rootProject.name + ".jar"
     dependencies {
         include(dependency('dev.selena.lua:LuaCore'))
     }
@@ -101,7 +101,7 @@ apply(plugin = "java")
 shadowJar {
 
     dependsOn(jar)
-    archiveName = rootProject.name
+    archiveName = rootProject.name + ".jar"
     dependencies {
         include(dependency("dev.selena.lua:LuaCore"))
     }
