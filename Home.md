@@ -5,7 +5,6 @@ Be sure to shadow/shade the lib into your plugin.
 
 ![Latest version](https://repo.selenadevelopment.com/api/badge/latest/releases/dev/selena/lua/LuaCore?name=Latest+Version)
 ## Maven
-For maven you will need to view the [shade plugin](https://maven.apache.org/plugins/maven-shade-plugin/) details.
 ```xml
 <repository>
   <id>selena-repos-releases</id>
@@ -20,7 +19,25 @@ For maven you will need to view the [shade plugin](https://maven.apache.org/plug
   <version>VERSION</version>
 </dependency>
 ```
-
+```xml
+<build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-shade-plugin</artifactId>
+        <version>3.2.4</version>
+        <executions>
+          <execution>
+            <phase>package</phase>
+            <goals>
+              <goal>shade</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+ </build>
+```
 
 ## Gradle groovy
 ```gradle
