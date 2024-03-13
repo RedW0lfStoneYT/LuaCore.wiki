@@ -134,7 +134,7 @@ shadowJar {
 }
 ```
 
-Note, at times there seems to be an issue with IridiumColorAPI and NBTApi (working on resolving this)  
+## Note, at times there seems to be an issue with IridiumColorAPI and NBTApi (working on resolving this)  
 for now you may need to add the following
 ```xml
 <repository>
