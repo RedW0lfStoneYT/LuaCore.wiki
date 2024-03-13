@@ -133,3 +133,25 @@ shadowJar {
     configurations = listOf(project.configurations.getByName("runtimeClasspath"))
 }
 ```
+
+Note, at times there seems to be an issue with IridiumColorAPI and NBTApi (working on resolving this)  
+for now you may need to add the following
+```xml
+<repository>
+    <id>codemc-repo</id>
+    <url>https://repo.codemc.io/repository/maven-public/</url>
+    <layout>default</layout>
+</repository>
+<repository>
+    <id>iridium</id>
+    <url>https://nexus.iridiumdevelopment.net/repository/maven-releases/</url>
+    <layout>default</layout>
+</repository>
+```
+```gradle
+maven {
+    url "https://repo.codemc.io/repository/maven-public/"
+}
+maven {
+    url "https://nexus.iridiumdevelopment.net/repository/maven-releases/"
+}
