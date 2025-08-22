@@ -1,6 +1,6 @@
 # Adding the API to your plugin
 
-To add the API to your plugin you must first add it into your 
+To add the API to your plugin you must first add it into your
 Gradle or Maven project  
 Be sure to shadow/shade the lib into your plugin.
 

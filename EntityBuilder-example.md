@@ -105,13 +105,13 @@ EntityBuilder testEntity = new EntityBuilder(EntityType.DROWNED)
         // Sets custom NBT data for the entity using TypedObject
         // (TypeObject is simply a wrapper for any object with a type for serialization)
         // Note: This data is stored under [PluginName].[KeyName]
-        .addCustomNBTData("test_nbt_key", new TypedObject("test_nbt_value", String.class));
+        .addCustomNBTData("test_nbt_key", new TypedObject("test_nbt_value"));
 // Spawns the entity in the world at the location 
 // Alternatively, you can use .spawn(Location)
 testEntity.spawn(location, world); 
 ```
 
-# Custom Pathfinder Goals
+## Custom Pathfinder Goals
 
 As of version 1.2.1, The EntityBuilder supports custom pathfinder goals.
 You can add your own pathfinder goals very easily with simply 1 extra class!
