@@ -111,7 +111,7 @@ EntityBuilder testEntity = new EntityBuilder(EntityType.DROWNED)
 testEntity.spawn(location, world); 
 ```
 
-Serialized json for EntityBuilder
+### Serialized json for EntityBuilder
 
 ```json
 {
