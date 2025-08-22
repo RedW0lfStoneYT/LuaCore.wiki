@@ -1,8 +1,10 @@
-## The Entity builder class
+# The Entity builder class
 
 The [EntityBuilder class](https://docs.selenadevelopment.com/dev/selena/luacore/utils/entities/EntityBuilder.html) is used to make creating custom entities more streamline.
+The EntityBuilder class can be serialized and deserialized using the [ConfigLoader](/Using-the-built-in-ConfigLoader.md) meaning if you have it stored in a config class it will be saved to the config and loaded correctly.
 
 Simple example usage
+
 ```java
 EntityBuilder entityBuilder = new EntityBuilder(EntityType.DROWNED)
 .setDisplayName("<GRADIENT:FFFFFF>Custom Drowned</GRADIENT:000000>")
@@ -115,13 +117,13 @@ As of version 1.2.1, The EntityBuilder supports custom pathfinder goals.
 You can add your own pathfinder goals very easily with simply 1 extra class!
 (Note you still need to use NMS for it)
 
-## How to use:
+## How to use
 
 For the custom pathfinder goals you just need three easy steps
 
-### Step 1, Adding NMS support:
+### Step 1, Adding NMS support
 
-Add something like PaperSpigots userdev 
+Add something like PaperSpigots userdev
 
 #### gradle
 

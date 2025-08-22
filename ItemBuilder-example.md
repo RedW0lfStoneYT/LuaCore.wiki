@@ -1,6 +1,7 @@
 # The Item builder class
 
 The [ItemBuilder class](https://docs.selenadevelopment.com/dev/selena/luacore/utils/items/ItemBuilder.html) is used to make creating custom items more streamline.
+The ItemBuilder class can be serialized and deserialized using the [ConfigLoader](/Using-the-built-in-ConfigLoader.md) meaning if you have it stored in a config class it will be saved to the config and loaded correctly.
 
 Simple example usage
 

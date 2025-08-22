@@ -14,7 +14,7 @@ Be sure to shadow/shade the lib into your plugin.
   <name>Selena Repositories</name>
   <url>https://repo.selenadevelopment.com/releases</url>
 </repository>
-``` 
+```
 
 ```xml
 <dependency>
