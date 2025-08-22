@@ -1,7 +1,9 @@
-## The Item builder class
+# The Item builder class
+
 The [ItemBuilder class](https://docs.selenadevelopment.com/dev/selena/luacore/utils/items/ItemBuilder.html) is used to make creating custom items more streamline.
 
-Example usage
+Simple example usage
+
 ```java
 public ItemStack test = new ItemBuilder(Material.STONE)
         .addCustomNBT("MapperClass", this) // You can store any value using addCustomNBT
@@ -12,4 +14,5 @@ public ItemStack test = new ItemBuilder(Material.STONE)
         .setLore("Line 1", "line 2") // There are 2 methods of setting the Lore, you can either use a string array or a List
         .build(); // Builds the item and returns the ItemStack 
 ```
+
 Please refer to the Docs for all the methods you can use

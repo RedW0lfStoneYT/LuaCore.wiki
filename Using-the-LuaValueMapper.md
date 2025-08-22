@@ -1,8 +1,10 @@
-## Using the [LuaValueMapper](https://docs.selenadevelopment.com/dev/selena/luacore/utils/lua/LuaValueMapper.html) 
+# Using the [LuaValueMapper](https://docs.selenadevelopment.com/dev/selena/luacore/utils/lua/LuaValueMapper.html)
+
 The LuaValueMapper can be used for mapping Lua values from a Lua script to a Java class.
 (Be sure that the Java variables have the same name as the LUA variables)
 
-### Example usage
+## Example usage
+
 ```lua
 -- lua script
 Test_String = "ABC"
@@ -39,7 +41,8 @@ public void mapClass() {
 }
 ```
 
-I suggest you create an Enum of the Mapped classes 
+I suggest you create an Enum of the Mapped classes
+
 ```java
 public enum ScriptSettings {
 

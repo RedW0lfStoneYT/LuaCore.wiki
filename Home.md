@@ -1,10 +1,13 @@
 # Adding the API to your plugin
+
 To add the API to your plugin you must first add it into your 
 Gradle or Maven project  
 Be sure to shadow/shade the lib into your plugin.
 
 ![Latest version](https://repo.selenadevelopment.com/api/badge/latest/releases/dev/selena/lua/LuaCore?name=Latest+Version)
+
 ## Maven
+
 ```xml
 <repository>
   <id>selena-repos-releases</id>
@@ -12,6 +15,7 @@ Be sure to shadow/shade the lib into your plugin.
   <url>https://repo.selenadevelopment.com/releases</url>
 </repository>
 ``` 
+
 ```xml
 <dependency>
   <groupId>dev.selena.lua</groupId>
@@ -19,6 +23,7 @@ Be sure to shadow/shade the lib into your plugin.
   <version>VERSION</version>
 </dependency>
 ```
+
 ```xml
 <build>
     <plugins>
@@ -40,6 +45,7 @@ Be sure to shadow/shade the lib into your plugin.
 ```
 
 ## Gradle groovy
+
 ```gradle
 repositories {
 // ...
@@ -50,6 +56,7 @@ repositories {
 // ...
 }
 ```
+
 ```gradle
 dependencies {
 // ...
@@ -57,10 +64,11 @@ dependencies {
 // ...
 }
 ```
+
 ```gradle
 plugins {
     // ...
-    id 'com.github.johnrengelman.shadow' version '7.1.2'
+    id 'com.gradleup.shadow' version '9.0.0-beta4'
     // ...
 }
 // ...
@@ -87,6 +95,7 @@ shadowJar {
 ```
 
 ## Gradle kotlin
+
 ```gradle
 repositories {
 // ...
@@ -97,6 +106,7 @@ repositories {
 // ...
 }
 ```
+
 ```gradle
 dependencies {
 // ...
@@ -104,11 +114,12 @@ dependencies {
 // ...
 }
 ```
+
 ```gradle
 // Note, This section is untested. I have not used kotlin for this 
 plugins {
     // ...
-    id("com.github.johnrengelman.shadow") version "7.1.2"
+    id("com.gradleup.shadow") version "9.0.0-beta4"
     // ...
 }
 // ...
@@ -135,7 +146,9 @@ shadowJar {
 ```
 
 ## Note, at times there seems to be an issue with IridiumColorAPI and NBTApi (working on resolving this)  
+
 for now you may need to add the following
+
 ```xml
 <repository>
     <id>codemc-repo</id>
@@ -148,6 +161,7 @@ for now you may need to add the following
     <layout>default</layout>
 </repository>
 ```
+
 ```gradle
 maven {
     url "https://repo.codemc.io/repository/maven-public/"
@@ -155,3 +169,4 @@ maven {
 maven {
     url "https://nexus.iridiumdevelopment.net/repository/maven-releases/"
 }
+```
