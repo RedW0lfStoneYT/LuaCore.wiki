@@ -115,119 +115,119 @@ testEntity.spawn(location, world);
 
 ```json
 {
-"testEntity": {
-    "attributes": {
-      "knockBackResistance": 10.0,
-      "fallDamageMultiplier": 2.0,
-      "explosionKnockbackResistance": 10.0,
-      "spawnReinforcements": 1.0,
-      "cameraDistance": 10.0,
-      "movementSpeed": 2.0,
-      "burningTimer": 2.0,
-      "entityScale": 2.0,
-      "maxAbsorption": 100.0,
-      "maxHealth": 100.0,
-      "armorToughnessBonus": 2.0,
-      "waterMovementEfficiency": 0.1,
-      "waypointTransmitRange": 10.0,
-      "safeFallDistance": 10.0,
-      "followRange": 1000.0,
-      "jumpStrength": 10.0,
-      "gravity": 0.01,
-      "oxygenBonus": 10.0,
-      "attackDamageBonus": 2.0,
-      "temptRange": 100.0,
-      "movementEfficiency": 0.5,
-      "flyingSpeed": 0.1,
-      "stepHeight": 2.0,
-      "waypointReceiveRange": 10.0,
-      "armorBonus": 2.0
-    },
-    "entityType": "DROWNED",
-    "displayName": "<red>Test</red> <SOLID:32a852>Entity",
-    "potionEffects": [
-      {
-        "effect": "minecraft:glowing",
-        "duration": 120,
-        "amplifier": 1,
-        "ambient": true,
-        "has-particles": true,
-        "has-icon": true
-      }
-    ],
-    "helmet": {
-      "DataVersion": 4325,
-      "id": "minecraft:player_head",
-      "count": 1,
-      "schema_version": 1
-    },
-    "chestplate": {
-      "DataVersion": 4325,
-      "id": "minecraft:diamond_chestplate",
-      "count": 1,
-      "schema_version": 1
-    },
-    "boots": {
-      "DataVersion": 4325,
-      "id": "minecraft:leather_boots",
-      "count": 1,
-      "schema_version": 1
-    },
-    "leggings": {
-      "DataVersion": 4325,
-      "id": "minecraft:diamond_leggings",
-      "count": 1,
-      "schema_version": 1
-    },
-    "mainHandItem": {
-      "DataVersion": 4325,
-      "id": "minecraft:diamond_sword",
-      "count": 1,
-      "schema_version": 1
-    },
-    "offHandItem": {
-      "DataVersion": 4325,
-      "id": "minecraft:shield",
-      "count": 1,
-      "schema_version": 1
-    },
-    "drops": [
-      {
-        "element": {
-          "type": "DIAMOND",
-          "amount": 1,
-          "stackable": true,
-          "usable": true,
-          "glowing": false,
-          "maxStackSize": -1
+    "testEntity": {
+        "attributes": {
+        "knockBackResistance": 10.0,
+        "fallDamageMultiplier": 2.0,
+        "explosionKnockbackResistance": 10.0,
+        "spawnReinforcements": 1.0,
+        "cameraDistance": 10.0,
+        "movementSpeed": 2.0,
+        "burningTimer": 2.0,
+        "entityScale": 2.0,
+        "maxAbsorption": 100.0,
+        "maxHealth": 100.0,
+        "armorToughnessBonus": 2.0,
+        "waterMovementEfficiency": 0.1,
+        "waypointTransmitRange": 10.0,
+        "safeFallDistance": 10.0,
+        "followRange": 1000.0,
+        "jumpStrength": 10.0,
+        "gravity": 0.01,
+        "oxygenBonus": 10.0,
+        "attackDamageBonus": 2.0,
+        "temptRange": 100.0,
+        "movementEfficiency": 0.5,
+        "flyingSpeed": 0.1,
+        "stepHeight": 2.0,
+        "waypointReceiveRange": 10.0,
+        "armorBonus": 2.0
         },
-        "weight": 1.0
-      }
-    ],
-    "metadataValues": {
-      "test_key": {
-        "class": "org.bukkit.metadata.FixedMetadataValue",
-        "value": "test_value",
-        "plugin": "CelestialLumberYard"
-      }
-    },
-    "customNBTData": {
-      "test_nbt_key": {
-        "value": "test_nbt_value"
-      }
-    },
-    "customPathfinderGoal": {
-      "0": {
-        "distance": 100.0,
-        "chance": 1.0,
-        "class": "dev.selena.examples.ExampleCustomGoal"
-      }
-    },
-    "hasAi": true,
-    "silent": true,
-    "vanillaDrops": false,
-    "removeDefaultGoals": true
-  }
+        "entityType": "DROWNED",
+        "displayName": "<red>Test</red> <SOLID:32a852>Entity",
+        "potionEffects": [
+        {
+            "effect": "minecraft:glowing",
+            "duration": 120,
+            "amplifier": 1,
+            "ambient": true,
+            "has-particles": true,
+            "has-icon": true
+        }
+        ],
+        "helmet": {
+        "DataVersion": 4325,
+        "id": "minecraft:player_head",
+        "count": 1,
+        "schema_version": 1
+        },
+        "chestplate": {
+        "DataVersion": 4325,
+        "id": "minecraft:diamond_chestplate",
+        "count": 1,
+        "schema_version": 1
+        },
+        "boots": {
+        "DataVersion": 4325,
+        "id": "minecraft:leather_boots",
+        "count": 1,
+        "schema_version": 1
+        },
+        "leggings": {
+        "DataVersion": 4325,
+        "id": "minecraft:diamond_leggings",
+        "count": 1,
+        "schema_version": 1
+        },
+        "mainHandItem": {
+        "DataVersion": 4325,
+        "id": "minecraft:diamond_sword",
+        "count": 1,
+        "schema_version": 1
+        },
+        "offHandItem": {
+        "DataVersion": 4325,
+        "id": "minecraft:shield",
+        "count": 1,
+        "schema_version": 1
+        },
+        "drops": [
+        {
+            "element": {
+            "type": "DIAMOND",
+            "amount": 1,
+            "stackable": true,
+            "usable": true,
+            "glowing": false,
+            "maxStackSize": -1
+            },
+            "weight": 1.0
+        }
+        ],
+        "metadataValues": {
+        "test_key": {
+            "class": "org.bukkit.metadata.FixedMetadataValue",
+            "value": "test_value",
+            "plugin": "CelestialLumberYard"
+        }
+        },
+        "customNBTData": {
+        "test_nbt_key": {
+            "value": "test_nbt_value"
+        }
+        },
+        "customPathfinderGoal": {
+        "0": {
+            "distance": 100.0,
+            "chance": 1.0,
+            "class": "dev.selena.examples.ExampleCustomGoal"
+        }
+        },
+        "hasAi": true,
+        "silent": true,
+        "vanillaDrops": false,
+        "removeDefaultGoals": true
+    }
 }
 ```
 
@@ -301,4 +301,29 @@ Now finally all you need to do is add the custom goal
  testEntity.addCustomPathfinderGoal(0, new TestPathfinder(100, 1));
  // Optional: If you want the new entity to only have your custom goal do the following:
  testEntity.setRemoveDefaultGoals(true);
+```
+
+### Json Results for Custom Goals
+
+```json
+{
+    "testEntity": {
+        "entityType": "DROWNED",
+        "potionEffects": [],
+        "drops": [],
+        "metadataValues": {},
+        "customNBTData": {},
+        "customPathfinderGoal": {
+        "0": {
+            "distance": 100.0,
+            "chance": 1.0,
+            "class": "dev.selena.celestial.utils.ExampleCustomGoal"
+        }
+        },
+        "hasAi": true,
+        "silent": false,
+        "vanillaDrops": true,
+        "removeDefaultGoals": true
+    }
+}
 ```
