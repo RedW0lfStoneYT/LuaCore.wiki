@@ -95,7 +95,7 @@ EntityBuilder testEntity = new EntityBuilder(EntityType.DROWNED)
         .addMetaDataValue("test_key", new FixedMetadataValue(LuaCore.getPlugin(), "test_value"))
         // Adds a custom drop item to the entity (Drops are handled with RandomCollection<ItemBuilder>)
         // Can take ItemStack, ItemBuilder, or you can call addDrops(Map<ItemBuilder, Double> drops) to add multiple drops at once
-        .addDrop(1, new ItemBuilder(Material.DIAMOND))
+        .addDrop(1, new ItemBuilder(Material.DIAMOND).setAmount(1))
         // Disables vanilla drops for the entity
         .setVanillaDrops(false)
         // Set the entities AI
@@ -109,6 +109,126 @@ EntityBuilder testEntity = new EntityBuilder(EntityType.DROWNED)
 // Spawns the entity in the world at the location 
 // Alternatively, you can use .spawn(Location)
 testEntity.spawn(location, world); 
+```
+
+Serialized json for EntityBuilder
+
+```json
+{
+"testEntity": {
+    "attributes": {
+      "knockBackResistance": 10.0,
+      "fallDamageMultiplier": 2.0,
+      "explosionKnockbackResistance": 10.0,
+      "spawnReinforcements": 1.0,
+      "cameraDistance": 10.0,
+      "movementSpeed": 2.0,
+      "burningTimer": 2.0,
+      "entityScale": 2.0,
+      "maxAbsorption": 100.0,
+      "maxHealth": 100.0,
+      "armorToughnessBonus": 2.0,
+      "waterMovementEfficiency": 0.1,
+      "waypointTransmitRange": 10.0,
+      "safeFallDistance": 10.0,
+      "followRange": 1000.0,
+      "jumpStrength": 10.0,
+      "gravity": 0.01,
+      "oxygenBonus": 10.0,
+      "attackDamageBonus": 2.0,
+      "temptRange": 100.0,
+      "movementEfficiency": 0.5,
+      "flyingSpeed": 0.1,
+      "stepHeight": 2.0,
+      "waypointReceiveRange": 10.0,
+      "armorBonus": 2.0
+    },
+    "entityType": "DROWNED",
+    "displayName": "<red>Test</red> <SOLID:32a852>Entity",
+    "potionEffects": [
+      {
+        "effect": "minecraft:glowing",
+        "duration": 120,
+        "amplifier": 1,
+        "ambient": true,
+        "has-particles": true,
+        "has-icon": true
+      }
+    ],
+    "helmet": {
+      "DataVersion": 4325,
+      "id": "minecraft:player_head",
+      "count": 1,
+      "schema_version": 1
+    },
+    "chestplate": {
+      "DataVersion": 4325,
+      "id": "minecraft:diamond_chestplate",
+      "count": 1,
+      "schema_version": 1
+    },
+    "boots": {
+      "DataVersion": 4325,
+      "id": "minecraft:leather_boots",
+      "count": 1,
+      "schema_version": 1
+    },
+    "leggings": {
+      "DataVersion": 4325,
+      "id": "minecraft:diamond_leggings",
+      "count": 1,
+      "schema_version": 1
+    },
+    "mainHandItem": {
+      "DataVersion": 4325,
+      "id": "minecraft:diamond_sword",
+      "count": 1,
+      "schema_version": 1
+    },
+    "offHandItem": {
+      "DataVersion": 4325,
+      "id": "minecraft:shield",
+      "count": 1,
+      "schema_version": 1
+    },
+    "drops": [
+      {
+        "element": {
+          "type": "DIAMOND",
+          "amount": 1,
+          "stackable": true,
+          "usable": true,
+          "glowing": false,
+          "maxStackSize": -1
+        },
+        "weight": 1.0
+      }
+    ],
+    "metadataValues": {
+      "test_key": {
+        "class": "org.bukkit.metadata.FixedMetadataValue",
+        "value": "test_value",
+        "plugin": "CelestialLumberYard"
+      }
+    },
+    "customNBTData": {
+      "test_nbt_key": {
+        "value": "test_nbt_value"
+      }
+    },
+    "customPathfinderGoal": {
+      "0": {
+        "distance": 100.0,
+        "chance": 1.0,
+        "class": "dev.selena.examples.ExampleCustomGoal"
+      }
+    },
+    "hasAi": true,
+    "silent": true,
+    "vanillaDrops": false,
+    "removeDefaultGoals": true
+  }
+}
 ```
 
 ## Custom Pathfinder Goals
